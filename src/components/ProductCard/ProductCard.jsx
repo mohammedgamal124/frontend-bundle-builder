@@ -151,10 +151,10 @@
               <div className="flex flex-col text-right">
                 {currentProduct?.oldPrice && (
                   <p className="text-[#D8392B] line-through text-[12px]">
-                    ${currentProduct.oldPrice}
+                     ${((currentQty || 1) * currentProduct.oldPrice).toFixed(2)}
                   </p>
                 )}
-                <p className="text-[#575757] font-semibold">${currentProduct?.price}</p>
+                <p className="text-[#575757] font-semibold">   ${((currentQty || 1) * currentProduct.price).toFixed(2)}</p>
               </div>
             </div>
           </div>
